@@ -1,0 +1,18 @@
+# Code Inspector - Python Dependencies
+# =====================================
+
+# MCP (Model Context Protocol)
+mcp>=1.0.0
+
+# LangChain Core
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+
+# LangGraph for agent orchestration
+langgraph>=0.2.0
+
+# MCP-LangChain integration
+langchain-mcp-adapters>=0.1.0
+
+# Utilities
+python-dotenv>=1.0.0
